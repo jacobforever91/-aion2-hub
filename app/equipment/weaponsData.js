@@ -999,4 +999,52 @@ weaponsData.push(
   }
 );
 
+weaponsData.push({
+  id: "110160025",
+  name: "Earth Greatsword",
+  region: "GLOBAL",
+  grade: "Common",
+  group: "Weapon",
+  category: "Greatsword",
+  itemType: "Greatsword",
+  equipType: "MainHand",
+  itemLevel: "20",
+  requiredLevel: "20",
+  tier: "2",
+  icon: "/equipment-icons/110160025.webp",
+  stats: toPairs([
+    ["Min Attack", "84"], ["Max Attack", "114"], ["Accuracy", "100"],
+    ["Critical Hit", "150"], ["Block", "150"],
+    ["Parry Damage Reduction Rate", "21%"], ["Parry Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "3.49% ~ 4.08%"], ["Damage Boost", "1.95% ~ 2.31%"],
+    ["Multi-hit Chance", "2.58% ~ 3.04%"], ["Weapon Damage Boost", "2.58% ~ 3.04%"],
+    ["Status Effect Chance", "6.90% ~ 8.01%"], ["Might", "6 ~ 14"],
+    ["Precision", "6 ~ 14"], ["Attack", "12 ~ 21"], ["Critical Hit", "18 ~ 28"],
+    ["Critical Attack", "26 ~ 37"], ["Back Attack", "26 ~ 37"], ["Front Attack", "26 ~ 37"],
+    ["Accuracy", "24 ~ 35"], ["Block", "14 ~ 23"], ["MP", "55 ~ 70"], ["HP", "110 ~ 134"],
+  ]),
+  obtain: ["Drops from Chaotic Lower Reshanta enemies in Devastated Remnants, including Abyss Swarm, Abyss Klaw, Abyss Rusty Rotan, Abyss Karnif and Abyss Krall units."],
+  details: [
+    {label: "Weapon range", value: "1.5 m"},
+    {label: "Manastone slots", value: "1"},
+    {label: "Binding", value: "Soul Bind"},
+    {label: "Sell price", value: "111 Kina (Bound)"},
+    {label: "Region/version", value: "AION 2 Global version 2.0.7.0 · manually reviewed 2026-11-28"},
+  ],
+  upgrades: "At +5: Min Attack 95, Max Attack 125.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.7.0",
+    capturedAt: "2026-11-28",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110160025",
+    note: "Item page manually checked for ID, grade, level, weapon stats, imprint ranges, manastone slot, enhancement limit and acquisition.",
+  },
+});
+
 export default weaponsData;
