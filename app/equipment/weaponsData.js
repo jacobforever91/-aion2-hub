@@ -1047,4 +1047,56 @@ weaponsData.push({
   },
 });
 
+weaponsData.push({
+  id: "110260025",
+  name: "Earth Longsword",
+  region: "GLOBAL",
+  grade: "Common",
+  group: "Weapon",
+  category: "Longsword",
+  itemType: "Longsword",
+  equipType: "MainHand",
+  itemLevel: "20",
+  requiredLevel: "20",
+  tier: "2",
+  icon: "/equipment-icons/110260025.webp",
+  stats: toPairs([
+    ["Min Attack", "79"], ["Max Attack", "99"], ["Accuracy", "150"],
+    ["Critical Hit", "50"], ["Block", "200"],
+    ["Parry Damage Reduction Rate", "15%"],
+    ["Shield Block Damage Reduction Rate", "25%"],
+    ["Parry Damage Reduction Amount", "100,000"],
+    ["Shield Block Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "3.49% ~ 4.08%"], ["Damage Boost", "1.95% ~ 2.31%"],
+    ["Multi-hit Chance", "2.58% ~ 3.04%"], ["Weapon Damage Boost", "2.58% ~ 3.04%"],
+    ["Status Effect Chance", "6.90% ~ 8.01%"], ["Might", "6 ~ 14"],
+    ["Precision", "6 ~ 14"], ["Attack", "12 ~ 21"], ["Critical Hit", "18 ~ 28"],
+    ["Critical Attack", "26 ~ 37"], ["Back Attack", "26 ~ 37"], ["Front Attack", "26 ~ 37"],
+    ["Accuracy", "24 ~ 35"], ["Block", "14 ~ 23"], ["MP", "55 ~ 70"], ["HP", "110 ~ 134"],
+  ]),
+  obtain: ["Drops from Chaotic Lower Reshanta enemies across Devastated Remnants, Black Fragments Area, Sulfur Tree Island and Archipelago of Siel's Wings."],
+  details: [
+    {label: "Weapon range", value: "1.3 m"},
+    {label: "Manastone slots", value: "1"},
+    {label: "Binding", value: "Soul Bind"},
+    {label: "Sell price", value: "111 Kina (Bound)"},
+    {label: "Skin", value: "Nameless Master (Longsword)"},
+    {label: "Region/version", value: "AION 2 Global version 2.0.8.0 · manually reviewed 2026-11-28"},
+  ],
+  upgrades: "Post-enchant stat gains are not listed on the reference page.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.8.0",
+    capturedAt: "2026-11-28",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110260025",
+    note: "Item page manually checked for ID, grade, level, longsword statistics, imprint ranges, manastone slot, binding, sell price, skin and acquisition.",
+  },
+});
+
 export default weaponsData;
