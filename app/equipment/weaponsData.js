@@ -1254,4 +1254,58 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "110440025",
+  name: "Anguish Bow",
+  region: "GLOBAL",
+  grade: "Epic",
+  rarityColor: "Purple",
+  group: "Weapon",
+  category: "Bow",
+  itemType: "Bow",
+  equipType: "MainHand",
+  itemLevel: "40",
+  requiredLevel: "37",
+  tier: "2",
+  icon: "/equipment-icons/110440025.webp",
+  stats: toPairs([
+    ["Min Attack", "157"], ["Max Attack", "198"], ["Accuracy", "100"],
+    ["Critical Hit", "100"], ["Block", "0"],
+    ["Parry Damage Reduction Rate", "20%"],
+    ["Parry Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "6.84 ~ 7.94"], ["Damage Boost", "3.82 ~ 4.46"],
+    ["Multi-hit Chance", "5.06 ~ 5.89"], ["Weapon Damage Boost", "5.06 ~ 5.89"],
+    ["Status Effect Chance", "13.50 ~ 15.60"], ["Might", "13 ~ 22"],
+    ["Precision", "13 ~ 22"], ["Attack", "24 ~ 35"], ["Critical Hit", "36 ~ 48"],
+    ["Critical Attack", "51 ~ 66"], ["Back Attack", "51 ~ 66"],
+    ["Front Attack", "51 ~ 66"], ["Accuracy", "48 ~ 62"], ["Block", "28 ~ 39"],
+    ["MP", "108 ~ 131"], ["HP", "217 ~ 257"],
+  ]),
+  imprintSlots: 3,
+  details: [
+    {label: "Weapon range", value: "20 m"},
+    {label: "Manastone slots", value: "3"},
+    {label: "Godstone slots", value: "1"},
+    {label: "Binding", value: "Bind on pickup"},
+    {label: "Sell price", value: "1,399 Kina (Bound)"},
+    {label: "Skin", value: "Royal Crest (Bow)"},
+    {label: "Region/version", value: "AION 2 Global version 2.0.6.0 · manually reviewed 2026-11-29"},
+  ],
+  upgrades: "Enchantable to +15; at +5, Min Attack and Max Attack each increase by 20.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.6.0",
+    capturedAt: "2026-11-29",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110440025",
+    note: "Individual item page checked for ID, Epic tier, level, Bow category, base stats, bonus-stat ranges, sockets, range, binding, sell price, skin and enchant values.",
+  },
+});
+
 export default weaponsData;
