@@ -1149,4 +1149,54 @@ weaponsData.push({
   },
 });
 
+weaponsData.push({
+  id: "110460025",
+  name: "Earth Bow",
+  region: "GLOBAL",
+  grade: "Common",
+  group: "Weapon",
+  category: "Bow",
+  itemType: "Bow",
+  equipType: "MainHand",
+  itemLevel: "20",
+  requiredLevel: "20",
+  tier: "2",
+  icon: "/equipment-icons/110460025.webp",
+  stats: toPairs([
+    ["Min Attack", "77"], ["Max Attack", "97"], ["Accuracy", "100"],
+    ["Critical Hit", "100"], ["Block", "0"],
+    ["Parry Damage Reduction Rate", "12%"],
+    ["Parry Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "3.49% ~ 4.08%"], ["Damage Boost", "1.95% ~ 2.31%"],
+    ["Multi-hit Chance", "2.58% ~ 3.04%"], ["Weapon Damage Boost", "2.58% ~ 3.04%"],
+    ["Status Effect Chance", "6.90% ~ 8.01%"], ["Might", "6 ~ 14"],
+    ["Precision", "6 ~ 14"], ["Attack", "12 ~ 21"], ["Critical Hit", "18 ~ 28"],
+    ["Critical Attack", "26 ~ 37"], ["Back Attack", "26 ~ 37"], ["Front Attack", "26 ~ 37"],
+    ["Accuracy", "24 ~ 35"], ["Block", "14 ~ 23"], ["MP", "55 ~ 70"], ["HP", "110 ~ 134"],
+  ]),
+  obtain: ["Drops from enemies in Chaotic Lower Reshanta."],
+  details: [
+    {label: "Weapon range", value: "20 m"},
+    {label: "Manastone slots", value: "1"},
+    {label: "Binding", value: "Soul Bind"},
+    {label: "Sell price", value: "111 Kina (Bound)"},
+    {label: "Skin", value: "Nameless Master (Bow)"},
+    {label: "Region/version", value: "AION 2 Global version 2.0.7.0 · manually reviewed 2026-11-29"},
+  ],
+  upgrades: "At +5: Min Attack +11, Max Attack +11.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.7.0",
+    capturedAt: "2026-11-29",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110460025",
+    note: "Individual item page checked for ID, tier, level, Bow category, base statistics, possible bonus-stat ranges, range, socket, binding, skin, enchant gains and acquisition."
+  },
+});
+
 export default weaponsData;
