@@ -302,7 +302,7 @@ const breastplates = [
   {"id":"210130044","name":"Conquering Breastplate","grade":"Unique","level":"51","required":"45","defense":"432","hp":"204","pool":"conquering51","sockets":"4","sell":"3,204 Gold","enchant":"+15","upgrade":"At +15: Defense 254, HP 90"},
   {"id":"210130052","name":"Vakron Breastplate","grade":"Unique","level":"70","required":"45","defense":"596","hp":"280","pool":"dragon78","sockets":"4","binding":"Bind on Pickup","sell":"40,000 Gold","enchant":"+15","upgrade":"At +15: Defense 351, HP 124. Exceed +3: Defense 103, HP 103, Damage Tolerance 1.5%, HP increase 1.5%.","obtain":["Raid reward: Abyssal Forge: Ludra.","Vakron Sky Island: Armor Selection Chest (Bound)."]},
   {"id":"210130053","name":"Nuakum Breastplate","grade":"Unique","level":"86","required":"45","defense":"734","hp":"344","pool":"dragon94","sockets":"4","binding":"Bind on Pickup","sell":"55,000 Gold","enchant":"+15","upgrade":"At +15: Defense 432, HP 152. Exceed +5: Defense 210, HP 210, Damage Tolerance 2.5%, HP increase 2.5%.","obtain":["Raid reward: Abyssal Forge: Ludra.","Ferocious Horn Den: Armor Selection Chest (Bound)."]},
-  {"id":"210130058","name":"Abyssal Breastplate","grade":"Unique","level":"86","required":"45","defense":"734","hp":"344","pool":"dragon94","sockets":"4","binding":"Bind on Pickup","sell":"55,000 Gold","enchant":"+15","upgrade":"At +15: Defense 432, HP 152. Exceed +5: Defense 210, HP 210, Damage Tolerance 2.5%, HP increase 2.5%.","obtain":["Raid reward: Abyssal Forge: Ludra."]},
+  {"id":"210130058","name":"Abyssal Breastplate","grade":"Unique","level":"86","required":"45","defense":"637","hp":"344","imprintPairs":[["Damage Boost","5.35% ~ 6.22%"],["Regeneration","2.36% ~ 2.78%"],["Perfect Chance","4.72% ~ 5.50%"],["Defense increase","3.15% ~ 3.69%"],["Double Resist","3.15% ~ 3.69%"],["Status Effect Resist","6.75% ~ 7.83%"],["Weapon Damage Tolerance","7.87% ~ 9.12%"],["Dexterity","11 ~ 20"],["Constitution","18 ~ 28"],["Willpower","9 ~ 17"],["Attack","22 ~ 32"],["Critical Hit","33 ~ 45"],["Accuracy","45 ~ 59"],["Defense","262 ~ 308"],["Evasion","26 ~ 37"],["Critical Damage Defense","269 ~ 316"],["Back Defense","269 ~ 316"],["Front Defense","269 ~ 316"],["Critical Hit Resist","47 ~ 61"],["Block","27 ~ 38"],["MP","100 ~ 122"],["HP","202 ~ 239"],["Natural MP Regen","24 ~ 35"],["Natural HP Regen","47 ~ 61"]],"sockets":"4","selections":"4","binding":"Bind on Pickup","sell":"55,000 Kina (Bound)","enchant":"+15","upgrade":"Enchantable to +15; post-enchant stat values are not listed on the reference page.","obtain":["Abyssal Forge: Ludra raid reward."],"manuallyReviewedAt":"2026-11-29","manualReviewNote":"Manually checked the Global item page for base defense/HP, all bonus-stat ranges, bind status, 4 manastone slots, 4 sub-stat choices, skin, upgrade cap and Ludra source.","sourcePage":"https://aion2.gaming.tools/items/210130058","sourceVersion":"2.0.12.0","regionVersion":"AION 2 Global version 2.0.12.0 · manually reviewed 2026-11-29","skin":"Netherworld Seeker (Breastplate)"},
   {"id":"210130060","name":"Dartan Breastplate","grade":"Unique","level":"46","required":"40","defense":"389","hp":"184","pool":"fallen46","sockets":"4","sell":"2,285 Gold","enchant":"+15","upgrade":"At +15: Defense 229, HP 82","obtain":["Dropped by Silent Dartan in Verteron or Altgard."]},
   {"id":"210130061","name":"Gartua Breastplate","grade":"Unique","level":"70","required":"45","defense":"596","hp":"280","pool":"dragon70","sockets":"4","sell":"8,257 Gold","enchant":"+15","upgrade":"At +15: Defense 351, HP 124. Exceed +3: Defense 103, HP 103, Damage Tolerance 1.5%, HP increase 1.5%.","obtain":["Dropped by Eternal Gartua in Verteron or Immortal Gartua in Altgard."]},
   {"id":"210130033","name":"Transcendent Breastplate","grade":"Unique","level":"43","required":"37","defense":"363","hp":"172","pool":"fallen46","sockets":"4","binding":"Bind on Pickup","sell":"1,865 Gold","enchant":"+15","upgrade":"At +15: Defense 214, HP 76","obtain":["Transcendent Armor Selection Chest (Bound)."]},
@@ -417,7 +417,7 @@ const breastplates = [
 ];
 const pairs = (entries) => entries.map(([label, value]) => ({label, value}));
 const GLOBAL_207_SYNC = new Set(["210130108","210130015","210130110","210130017"]);
-const AION2HUB_MANUAL_SYNC = new Set(["210140045","210140128","210140129","210140130","210140131","210140132","210140133","210140134","210140135","210140136","210140137","210140139","210140140","210140046",]);
+const AION2HUB_MANUAL_SYNC = new Set(["210130058","210140045","210140128","210140129","210140130","210140131","210140132","210140133","210140134","210140135","210140136","210140137","210140139","210140140","210140046",]);
 const aion2HubManualSource = {
   name: "AION2 Hub Global item database (manual item-page review)",
   region: "Global Launch Scale Test snapshot",
@@ -452,16 +452,17 @@ export default breastplates.map((item) => ({
     {label: "Binding", value: item.binding || "Bind on Equip"},
     {label: "Manastone sockets", value: item.sockets},
     {label: "Soul imprint selection", value: item.selectionText || ("Choose " + (item.imprintSelection || item.sockets) + " sub-stats")},
+    ...(item.skin ? [{label: "Skin", value: item.skin}] : []),
     ...(item.skillRoll ? [{label: "Class skill roll", value: "One class skill may roll as a Lv 1 sub-stat, depending on class."}] : []),
     ...(item.faction ? [{label: "Faction", value: item.faction}] : []),
     {label: "Sell price", value: item.sell},
     {label: "Enchantable to", value: item.enchant},
-    {label: "Region/version", value: "Global Launch Scale Test client · 2026-09-19"},
+    {label: "Region/version", value: item.regionVersion || "Global Launch Scale Test client · 2026-09-19"},
   ],
   upgrades: item.upgrade,
   obtain: item.obtain,
   verificationStatus: AION2HUB_MANUAL_SYNC.has(item.id) ? "MANUALLY_REVIEWED" : GLOBAL_207_SYNC.has(item.id) ? "GLOBAL_207_CROSSCHECKED" : "",
-  source: AION2HUB_MANUAL_SYNC.has(item.id) ? {...aion2HubManualSource, capturedAt: item.manuallyReviewedAt || aion2HubManualSource.capturedAt, note: item.manualReviewNote, ...(item.sourcePage ? {referenceUrl: item.sourcePage} : {})} : GLOBAL_207_SYNC.has(item.id) ? current207Source : {
+  source: AION2HUB_MANUAL_SYNC.has(item.id) ? {...aion2HubManualSource, capturedAt: item.manuallyReviewedAt || aion2HubManualSource.capturedAt, note: item.manualReviewNote, ...(item.sourceVersion ? {clientVersion: item.sourceVersion} : {}), ...(item.sourcePage ? {referenceUrl: item.sourcePage} : {})} : GLOBAL_207_SYNC.has(item.id) ? current207Source : {
     name: "AION 2 VISION independent item database",
     region: "Global Launch Scale Test snapshot",
     capturedAt: "2026-09-19",
