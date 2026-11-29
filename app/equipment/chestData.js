@@ -186,7 +186,7 @@ const breastplates = [
   {"id":"210150058","name":"Korin Breastplate","grade":"Rare","level":"35","required":"35","defense":"294","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Bind on Equip","sell":"408 Gold","enchant":"+5","upgrade":"At +5: Defense 58, HP 21","skillRoll":true,"obtain":["Dropped by Blooming Korin (Lv 45 world boss, Verteron)."]},
   {"id":"210150059","name":"Teegant Breastplate","grade":"Rare","level":"35","required":"35","defense":"294","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Bind on Equip","sell":"408 Gold","enchant":"+5","upgrade":"At +5: Defense 58, HP 21","skillRoll":true,"obtain":["Dropped by Bodyguard Teegant (Lv 45 world boss, Verteron)."]},
   {"id":"210150067","name":"Aed Breastplate","grade":"Rare","level":"35","required":"35","defense":"294","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Bind on Equip","sell":"408 Gold","enchant":"+5","upgrade":"At +5: Defense 58, HP 21","skillRoll":true,"obtain":["Dropped by Black Warrior Aed (Lv 45 world boss, Altgard)."]},
-  {"id":"210150068","name":"Rajit Breastplate","grade":"Rare","level":"35","required":"35","defense":"294","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Bind on Equip","sell":"408 Gold","enchant":"+5","upgrade":"At +5: Defense 58, HP 21","skillRoll":true,"obtain":["Dropped by Faithful Rajit (Lv 45 world boss, Altgard)."]},
+  {"id":"210150068","name":"Rajit Breastplate","grade":"Rare","level":"35","required":"35","defense":"255","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Soul Bind","sell":"408 Kina (Bound)","enchant":"+5","upgrade":"At +5: Defense +50, HP +42 (totals: Defense 305, HP 182); enchantable to +5.","skillRoll":true,"skin":"Silent Steel (Breastplate)","manuallyReviewedAt":"2026-11-29","sourcePage":"https://aion2.gaming.tools/items/210150068","sourceVersion":"1.0.21.0","regionVersion":"AION 2 Global version 1.0.21.0 · manually reviewed 2026-11-29","obtain":["Drop: Faithful Rajit (Lv 45) at Sanctum Outpost, Altgard (8.67%)."]},
   {"id":"210150069","name":"Vargor Breastplate","grade":"Rare","level":"35","required":"35","defense":"294","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Bind on Equip","sell":"408 Gold","enchant":"+5","upgrade":"At +5: Defense 58, HP 21","skillRoll":true,"obtain":["Dropped by Berserker Vargor (Lv 45 world boss, Altgard)."]},
   {"id":"210150070","name":"Lannar Breastplate","grade":"Rare","level":"35","required":"35","defense":"294","hp":"140","pool":"rare35","imprintSelection":"2","sockets":"2","binding":"Bind on Equip","sell":"408 Gold","enchant":"+5","upgrade":"At +5: Defense 58, HP 21","skillRoll":true,"obtain":["Dropped by Blood Warrior Lannar (Lv 45 world boss, Altgard)."]},
   {"id":"210150034","name":"Chaser Breastplate","grade":"Rare","level":"21","defense":"173","hp":"84","imprintPairs":[["Defense","37 ~ 37"],["Natural MP Regen","8 ~ 8"]],"selectionText":"Selectable sub-stats","sockets":"2","binding":"Bound","sell":"119 Gold","enchant":"+5","upgrade":"At +5: Defense 34, HP 13","obtain":["Reward from Finding Stolen Relics (Lv 24 quest)."]},
@@ -417,6 +417,8 @@ const breastplates = [
 ];
 const pairs = (entries) => entries.map(([label, value]) => ({label, value}));
 const GLOBAL_207_SYNC = new Set(["210130108","210130015","210130110","210130017"]);
+const COMMUNITY_MANUAL_SYNC = new Set(["210150068"]);
+const communityManualSource = {name: "gaming.tools AION 2 Global Database (manually reviewed)", region: "GLOBAL", clientVersion: "2.0.6.0", capturedAt: "2026-11-29", official: false, status: "MANUALLY_REVIEWED"};
 const AION2HUB_MANUAL_SYNC = new Set(["210130058","210140045","210140128","210140129","210140130","210140131","210140132","210140133","210140134","210140135","210140136","210140137","210140139","210140140","210140046",]);
 const aion2HubManualSource = {
   name: "AION2 Hub Global item database (manual item-page review)",
@@ -461,8 +463,8 @@ export default breastplates.map((item) => ({
   ],
   upgrades: item.upgrade,
   obtain: item.obtain,
-  verificationStatus: AION2HUB_MANUAL_SYNC.has(item.id) ? "MANUALLY_REVIEWED" : GLOBAL_207_SYNC.has(item.id) ? "GLOBAL_207_CROSSCHECKED" : "",
-  source: AION2HUB_MANUAL_SYNC.has(item.id) ? {...aion2HubManualSource, capturedAt: item.manuallyReviewedAt || aion2HubManualSource.capturedAt, note: item.manualReviewNote, ...(item.sourceVersion ? {clientVersion: item.sourceVersion} : {}), ...(item.sourcePage ? {referenceUrl: item.sourcePage} : {})} : GLOBAL_207_SYNC.has(item.id) ? current207Source : {
+  verificationStatus: AION2HUB_MANUAL_SYNC.has(item.id) || COMMUNITY_MANUAL_SYNC.has(item.id) ? "MANUALLY_REVIEWED" : GLOBAL_207_SYNC.has(item.id) ? "GLOBAL_207_CROSSCHECKED" : "",
+  source: COMMUNITY_MANUAL_SYNC.has(item.id) ? {...communityManualSource, clientVersion: item.sourceVersion || communityManualSource.clientVersion, referenceUrl: item.sourcePage} : AION2HUB_MANUAL_SYNC.has(item.id) ? {...aion2HubManualSource, capturedAt: item.manuallyReviewedAt || aion2HubManualSource.capturedAt, note: item.manualReviewNote, ...(item.sourceVersion ? {clientVersion: item.sourceVersion} : {}), ...(item.sourcePage ? {referenceUrl: item.sourcePage} : {})} : GLOBAL_207_SYNC.has(item.id) ? current207Source : {
     name: "AION 2 VISION independent item database",
     region: "Global Launch Scale Test snapshot",
     capturedAt: "2026-09-19",
