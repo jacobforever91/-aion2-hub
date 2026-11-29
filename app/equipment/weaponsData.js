@@ -1099,4 +1099,54 @@ weaponsData.push({
   },
 });
 
+weaponsData.push({
+  id: "110360025",
+  name: "Earth Dagger",
+  region: "GLOBAL",
+  grade: "Common",
+  group: "Weapon",
+  category: "Dagger",
+  itemType: "Dagger",
+  equipType: "MainHand",
+  itemLevel: "20",
+  requiredLevel: "20",
+  tier: "2",
+  icon: "/equipment-icons/110360025.webp",
+  stats: toPairs([
+    ["Min Attack", "69"], ["Max Attack", "89"], ["Accuracy", "50"],
+    ["Critical Hit", "200"], ["Block", "50"],
+    ["Parry Damage Reduction Rate", "12%"],
+    ["Parry Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "3.49% ~ 4.08%"], ["Damage Boost", "1.95% ~ 2.31%"],
+    ["Multi-hit Chance", "2.58% ~ 3.04%"], ["Weapon Damage Boost", "2.58% ~ 3.04%"],
+    ["Status Effect Chance", "6.90% ~ 8.01%"], ["Might", "6 ~ 14"],
+    ["Precision", "6 ~ 14"], ["Attack", "12 ~ 21"], ["Critical Hit", "18 ~ 28"],
+    ["Critical Attack", "26 ~ 37"], ["Back Attack", "26 ~ 37"], ["Front Attack", "26 ~ 37"],
+    ["Accuracy", "24 ~ 35"], ["Block", "14 ~ 23"], ["MP", "55 ~ 70"], ["HP", "110 ~ 134"],
+  ]),
+  obtain: ["Drops from multiple Chaotic Lower Reshanta enemies; the reference lists individual creatures and drop chances."],
+  details: [
+    {label: "Weapon range", value: "1 m"},
+    {label: "Manastone slots", value: "1"},
+    {label: "Binding", value: "Soul Bind"},
+    {label: "Sell price", value: "111 Kina (Bound)"},
+    {label: "Skin", value: "Nameless Master (Dagger)"},
+    {label: "Region/version", value: "AION 2 Global version 2.0.7.0 · manually reviewed 2026-11-29"},
+  ],
+  upgrades: "At +5: Min Attack +11, Max Attack +11.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.7.0",
+    capturedAt: "2026-11-29",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110360025",
+    note: "Individual item page checked for ID, category, level, weapon statistics, imprint ranges, enchant increments, binding, skin and listed acquisition data.",
+  },
+});
+
 export default weaponsData;
