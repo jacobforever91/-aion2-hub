@@ -1700,4 +1700,61 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "115060025",
+  name: "Earth Guard",
+  region: "GLOBAL",
+  grade: "Common",
+  group: "Weapon",
+  category: "Guard",
+  itemType: "Guarder",
+  equipType: "SubHand",
+  itemLevel: "20",
+  requiredLevel: "20",
+  icon: "/equipment-icons/115060025.webp",
+  stats: toPairs([
+    ["Attack", "40"],
+    ["Accuracy", "50"],
+    ["Critical Hit", "50"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "2.72% ~ 3.20%"],
+    ["Damage Boost", "1.56% ~ 1.86%"],
+    ["Multi-hit Chance", "2.07% ~ 2.45%"],
+    ["Weapon Damage Boost", "2.07% ~ 2.45%"],
+    ["Status Effect Chance", "5.52% ~ 6.42%"],
+    ["Might", "5 ~ 13"],
+    ["Precision", "5 ~ 13"],
+    ["Attack", "10 ~ 19"],
+    ["Critical Hit", "14 ~ 23"],
+    ["Critical Attack", "21 ~ 31"],
+    ["Back Attack", "21 ~ 31"],
+    ["Front Attack", "21 ~ 31"],
+    ["Accuracy", "19 ~ 29"],
+    ["Block", "11 ~ 20"],
+    ["MP", "44 ~ 58"],
+    ["HP", "88 ~ 108"],
+  ]),
+  obtain: ["Draupnir reward (Global variant)", "Drops from monsters in the Global client"],
+  details: [
+    {label: "Binding", value: "Soul Bind"},
+    {label: "Manastone sockets", value: "1"},
+    {label: "Soul imprint selection", value: "Choose 1 sub-stat"},
+    {label: "Sell price", value: "111 Kina (Bound)"},
+    {label: "Enchantable to", value: "+5"},
+    {label: "Region/version", value: "AION 2 Global 2.0.8.0 · individually reviewed 2026-11-30"},
+  ],
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global item page (individually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.8.0",
+    capturedAt: "2026-11-30",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/115060025",
+  },
+});
+
 export default weaponsData;
