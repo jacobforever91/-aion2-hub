@@ -1362,4 +1362,58 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "110640025",
+  name: "Anguish Orb",
+  region: "GLOBAL",
+  grade: "Epic",
+  rarityColor: "Purple",
+  group: "Weapon",
+  category: "Orb",
+  itemType: "Orb",
+  equipType: "MainHand",
+  itemLevel: "40",
+  requiredLevel: "37",
+  tier: "2",
+  icon: "/equipment-icons/110640025.webp",
+  stats: toPairs([
+    ["Min Attack", "122"], ["Max Attack", "244"], ["Accuracy", "50"],
+    ["Critical Hit", "150"], ["Block", "0"],
+    ["Parry Damage Reduction Rate", "17%"],
+    ["Parry Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "6.84 ~ 7.94"], ["Damage Boost", "3.82 ~ 4.46"],
+    ["Multi-hit Chance", "5.06 ~ 5.89"], ["Weapon Damage Boost", "5.06 ~ 5.89"],
+    ["Status Effect Chance", "13.50 ~ 15.60"], ["Might", "13 ~ 22"],
+    ["Precision", "13 ~ 22"], ["Attack", "24 ~ 35"], ["Critical Hit", "36 ~ 48"],
+    ["Critical Attack", "51 ~ 66"], ["Back Attack", "51 ~ 66"],
+    ["Front Attack", "51 ~ 66"], ["Accuracy", "48 ~ 62"], ["Block", "28 ~ 39"],
+    ["MP", "108 ~ 131"], ["HP", "217 ~ 257"],
+  ]),
+  imprintSlots: 3,
+  obtain: ["Draupnir", "Abyssal Forge: Ludra"],
+  details: [
+    {label: "Weapon range", value: "20 m"},
+    {label: "Manastone slots", value: "3"},
+    {label: "Godstone slots", value: "1"},
+    {label: "Binding", value: "Bind on pickup"},
+    {label: "Sell price", value: "1,399 Kina (Bound)"},
+    {label: "Skin", value: "Royal Crest (Orb)"},
+    {label: "Region/version", value: "AION 2 Global client · manually reviewed 2026-11-30"},
+  ],
+  upgrades: "Enchantable to +15; at +5, Min Attack and Max Attack each increase by 20.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    capturedAt: "2026-11-30",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110640025?variant=110640029",
+    note: "Individual Global item page checked for ID, Epic tier, level, Orb category, base stats, bonus-stat ranges, sockets, range, binding, sell price, skin, listed sources and enhancement table.",
+  },
+});
+
 export default weaponsData;
