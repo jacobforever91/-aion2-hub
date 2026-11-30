@@ -1644,4 +1644,60 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "110740029",
+  name: "Anguish Mace",
+  region: "GLOBAL",
+  grade: "Epic",
+  rarityColor: "Purple",
+  group: "Weapon",
+  category: "Mace",
+  itemType: "Mace",
+  equipType: "MainHand",
+  itemLevel: "40",
+  requiredLevel: "37",
+  tier: "2",
+  icon: "/equipment-icons/110740029.webp",
+  stats: toPairs([
+    ["Min Attack", "142"], ["Max Attack", "183"], ["Accuracy", "100"],
+    ["Critical Hit", "50"], ["Block", "50"],
+    ["Parry Damage Reduction Rate", "23%"],
+    ["Shield Block Damage Reduction Rate", "35%"],
+    ["Parry Damage Reduction Amount", "100,000"],
+    ["Shield Block Damage Reduction Amount", "100,000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "6.84% ~ 7.94%"], ["Damage Boost", "3.82% ~ 4.46%"],
+    ["Multi-hit Chance", "5.06% ~ 5.89%"], ["Weapon Damage Boost", "5.06% ~ 5.89%"],
+    ["Status Effect Chance", "13.50% ~ 15.60%"], ["Might", "13 ~ 22"],
+    ["Precision", "13 ~ 22"], ["Attack", "24 ~ 35"], ["Critical Hit", "36 ~ 48"],
+    ["Critical Attack", "51 ~ 66"], ["Back Attack", "51 ~ 66"],
+    ["Front Attack", "51 ~ 66"], ["Accuracy", "48 ~ 62"], ["Block", "28 ~ 39"],
+    ["MP", "108 ~ 131"], ["HP", "217 ~ 257"],
+  ]),
+  imprintSlots: 3,
+  obtain: ["Draupnir", "Abyssal Forge: Ludra"],
+  details: [
+    {label: "Weapon range", value: "20 m"},
+    {label: "Manastone slots", value: "3"},
+    {label: "Godstone slots", value: "1"},
+    {label: "Binding", value: "Bind on pickup"},
+    {label: "Sell price", value: "1,399 Kina (Bound)"},
+    {label: "Skin", value: "Royal Crest (Mace)"},
+    {label: "Region/version", value: "AION 2 Global item reference · individually reviewed 2026-11-30"},
+  ],
+  upgrades: "Enhancement table reviewed through +10; at +10, Min Attack and Max Attack each increase by 45.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global Database (manually reviewed)",
+    region: "GLOBAL",
+    capturedAt: "2026-11-30",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110740029",
+    note: "Individual item page checked for ID, Epic tier, level, Mace/MainHand classification, base stats, bonus-stat ranges, sockets, weapon range, binding, price, skin, listed acquisition sources and enhancement values.",
+  },
+});
+
 export default weaponsData;
