@@ -2061,4 +2061,54 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "110250013",
+  name: "Vagabond Longsword",
+  region: "GLOBAL",
+  grade: "Rare",
+  group: "Weapon",
+  category: "Longsword",
+  itemType: "Longsword",
+  equipType: "MainHand",
+  itemLevel: "30",
+  requiredLevel: "30",
+  icon: "/equipment-icons/110250013.webp",
+  stats: toPairs([
+    ["Min Attack", "121"], ["Max Attack", "151"], ["Accuracy", "150"],
+    ["Critical Hit", "50"], ["Block", "200"], ["Parry Damage Reduction Rate", "19%"],
+    ["Shield Block Damage Reduction Rate", "30%"],
+    ["Parry Damage Reduction Amount", "100000"], ["Shield Block Damage Reduction Amount", "100000"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "5.06% ~ 5.89%"], ["Damage Boost", "2.83% ~ 3.32%"],
+    ["Multi-hit Chance", "3.75% ~ 4.38%"], ["Weapon Damage Boost", "3.75% ~ 4.38%"],
+    ["Status Effect Chance", "10.00% ~ 11.57%"], ["Might", "10 ~ 19"],
+    ["Precision", "10 ~ 19"], ["Attack", "17 ~ 27"], ["Critical Hit", "26 ~ 37"],
+    ["Critical Attack", "37 ~ 50"], ["Back Attack", "37 ~ 50"], ["Front Attack", "37 ~ 50"],
+    ["Accuracy", "36 ~ 48"], ["Block", "21 ~ 31"], ["MP", "80 ~ 99"], ["HP", "161 ~ 192"],
+  ]),
+  obtain: ["Drops from monsters in Chaotic Lower Reshanta"],
+  details: [
+    {label: "Weapon range", value: "1.3 m"},
+    {label: "Manastone sockets", value: "2"},
+    {label: "Binding", value: "Soul Bind"},
+    {label: "Sell price", value: "436 Kina (Bound)"},
+    {label: "Skin", value: "Ancient Remnant (Longsword)"},
+    {label: "Enchantable to", value: "+5; Min Attack +17, Max Attack +17 at +5"},
+    {label: "Region/version", value: "AION 2 Global version 2.0.7.0 · manually reviewed 2026-11-30"},
+  ],
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global item page (individually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.7.0",
+    capturedAt: "2026-11-30",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/110250013",
+    note: "Single item page checked for ID, Rare tier, item/required level, weapon type, all fixed stats, all 16 possible sub-stat ranges, sockets, weapon range, Soul Bind, sell price, skin and +5 enchant values. Client-listed selection/value weights are omitted because draw and value rules are unverified.",
+  },
+});
+
 export default weaponsData;
