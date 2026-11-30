@@ -1525,4 +1525,61 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "115040029",
+  name: "Anguish Guard",
+  region: "GLOBAL",
+  grade: "Epic",
+  rarityColor: "Purple",
+  group: "Weapon",
+  category: "Guard",
+  itemType: "Guarder",
+  equipType: "SubHand",
+  itemLevel: "40",
+  requiredLevel: "37",
+  tier: "2",
+  icon: "/equipment-icons/115040029.webp",
+  stats: toPairs([
+    ["Attack", "94"], ["Accuracy", "50"], ["Critical Hit", "50"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "5.32% ~ 6.19%"], ["Damage Boost", "3.05% ~ 3.58%"],
+    ["Multi-hit Chance", "4.05% ~ 4.73%"], ["Weapon Damage Boost", "4.05% ~ 4.73%"],
+    ["Status Effect Chance", "10.8% ~ 12.49%"], ["Might", "10 ~ 19"],
+    ["Precision", "10 ~ 19"], ["Attack", "19 ~ 29"], ["Critical Hit", "29 ~ 40"],
+    ["Critical Attack", "41 ~ 54"], ["Back Attack", "41 ~ 54"],
+    ["Front Attack", "41 ~ 54"], ["Accuracy", "38 ~ 51"], ["Block", "22 ~ 32"],
+    ["MP", "86 ~ 106"], ["HP", "173 ~ 206"],
+    ["Vicious Strike Skill", "Lv 1"], ["Poach Skill", "Lv 1"],
+    ["Annihilate Skill", "Lv 1"], ["Judgment Skill", "Lv 1"],
+    ["Debilitating Smash Skill", "Lv 1"], ["Punishment Skill", "Lv 1"],
+    ["Pummel Skill", "Lv 1"], ["Shield Smite Skill", "Lv 1"],
+    ["Shield Rush Skill", "Lv 1"], ["Warding Strike Skill", "Lv 1"],
+    ["Flash Rampage Skill", "Lv 1"], ["Defiance Skill", "Lv 1"],
+  ]),
+  imprintSlots: 3,
+  obtain: ["Abyssal Forge: Ludra", "Party Dungeon"],
+  details: [
+    {label: "Manastone slots", value: "3"},
+    {label: "Godstone slots", value: "1"},
+    {label: "Binding", value: "Bind on pickup"},
+    {label: "Sell price", value: "1,399 Gold"},
+    {label: "Region/version", value: "Global Launch Scale Test client · 2026-09-19"},
+    {label: "Soul imprint", value: "Choose 3 properties; one listed skill can roll at Lv 1"},
+  ],
+  upgrades: "Enchantable to +10; at +10, Attack increases by 33.",
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "AION2Hub.com Global item database (manually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "Global Launch Scale Test",
+    capturedAt: "2026-11-30",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2hub.com/database/items/115040029",
+    note: "Reviewed this individual item page, including its separate Global values, Guard/SubHand classification, fixed stats, soul-imprint ranges and skill options, sockets, binding, price, enhancement and listed acquisition methods.",
+  },
+});
+
 export default weaponsData;
