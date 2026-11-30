@@ -2948,7 +2948,7 @@ const armorPieces = [
   {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","id":"210250017","name":"Expert's Orichalcum Greaves (Asmodians)","level":"26","required":"28","defense":"252","hp":"108","pool":"2:rare30","sell":"286 Gold","upgrade":"At +5: Defense 43, HP 16","faction":"Asmodians","crafting":"Tailoring Lv 15 · Splendent Orichalcum Greaves ×1, Expert's Refining Stone ×2, Fine Orichalcum Ore ×3, Fine Odyle ×2; 25% combo chance","obtain":["Craft at the Dark Armorsmithing Table in Verteron"]},
   {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","level":"20","required":"20","defense":"137","hp":"60","pool":"2:rare20","sell":"111 Gold","upgrade":"At +5: Defense 33, HP 12","id":"210250011","name":"Frontline Greaves","obtain":["Acquisition route not listed in the Global client snapshot"]},
   {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","level":"25","required":"25","defense":"173","hp":"75","pool":"2:rare25","sell":"156 Gold","upgrade":"At +5: Defense 41, HP 15","id":"210250012","name":"Intruder Greaves","obtain":["Acquisition route not listed in the Global client snapshot"]},
-  {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","level":"30","required":"30","defense":"209","hp":"90","pool":"2:rare30","sell":"218 Gold","upgrade":"At +5: Defense 50, HP 18","id":"210250013","name":"Vagabond Greaves","obtain":["Drop: various creatures, including Argo, the Spirit King and Guardian Lord Nahma (Lv 65 world bosses, Chaotic Lower Reshanta)"]},
+  {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","selections":"2","enchant":"+5","level":"30","required":"30","defense":"181","hp":"90","pool":"2:vagabondGreaves30","sell":"218 Kina (Bound)","binding":"Soul Bind","skin":"Adamant Guardian (Greaves)","upgrade":"At +5: Defense +43, HP +36","manuallyReviewedAt":"2026-11-30","sourcePage":"https://aion2data.com/items/210250013-vagabond-greaves","sourceVersion":"2026.11.11","regionVersion":"AION 2 Global item reference · manually reviewed 2026-11-30","id":"210250013","name":"Vagabond Greaves","obtain":["Drops from monsters in the Global client"]},
   {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","level":"20","required":"20","defense":"137","hp":"60","pool":"2:rare20","sell":"111 Gold","upgrade":"At +5: Defense 33, HP 12","id":"210250004","name":"Ethereal Greaves","obtain":["Drop: various creatures, including Neikel of the East and Rotten Kutar (Lv 45 world bosses)"]},
   {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","level":"25","required":"25","defense":"173","hp":"75","pool":"2:rare25","sell":"156 Gold","upgrade":"At +5: Defense 41, HP 15","id":"210250005","name":"Comet Greaves","obtain":["Drop: various creatures, including Neikel of the East and Rotten Kutar (Lv 45 world bosses)"]},
   {"category":"Pants","grade":"Rare","equipType":"Pants","sockets":"2","enchant":"+5","level":"20","required":"20","defense":"137","hp":"60","pool":"2:rare20","sell":"111 Gold","upgrade":"At +5: Defense 33, HP 12","id":"210250009","name":"Chaos Greaves","obtain":["Drop: various creatures, including Melted Danar, Black Warrior Aed and Faithful Rajit (Lv 45 world bosses, Altgard)"]},
@@ -3829,6 +3829,42 @@ armorPieces.push({
   obtain: ["Drops from monsters in the Global client"],
 });
 
+imprintPools["2:vagabondGreaves30"] = [
+  ["Critical Damage Defense", "117 ~ 142"], ["Critical Hit Resist", "20 ~ 30"],
+  ["Block", "11 ~ 20"], ["MP", "44 ~ 58"], ["HP", "88 ~ 108"],
+  ["Natural MP Regen", "10 ~ 19"], ["Natural HP Regen", "20 ~ 30"],
+  ["Critical Hit", "14 ~ 23"], ["Accuracy", "19 ~ 29"], ["Defense", "114 ~ 138"],
+  ["Evasion", "11 ~ 20"], ["Back Defense", "117 ~ 142"], ["Front Defense", "117 ~ 142"],
+  ["Dexterity", "4 ~ 12"], ["Constitution", "7 ~ 15"], ["Willpower", "5 ~ 13"],
+  ["Attack", "9 ~ 17"], ["Damage Tolerance", "4.5% ~ 5.25%"],
+  ["Status Effect Resist", "2.94% ~ 3.45%"], ["Perfect Chance", "2.06% ~ 2.44%"],
+  ["Endurance", "1.37% ~ 1.65%"], ["Attack increase", "0.91% ~ 1.12%"],
+  ["Double Resist", "1.37% ~ 1.65%"], ["Multi-hit Resist", "2.06% ~ 2.44%"],
+];
+imprintPools["vagabondPauldrons30"] = [
+  ["Critical Damage Boost", "5.00% ~ 5.82%"], ["Regeneration", "0.75% ~ 0.93%"],
+  ["Double Chance", "0.66% ~ 0.83%"], ["Defense increase", "1.00% ~ 1.22%"],
+  ["Endurance Penetration", "0.75% ~ 0.93%"], ["Status Effect Resist", "2.14% ~ 2.53%"],
+  ["Perfect Resist", "1.25% ~ 1.51%"], ["Dexterity", "7 ~ 15"],
+  ["Constitution", "4 ~ 12"], ["Willpower", "9 ~ 17"], ["Attack", "7 ~ 15"],
+  ["Critical Hit", "10 ~ 19"], ["Accuracy", "14 ~ 23"], ["Defense", "83 ~ 102"],
+  ["Evasion", "8 ~ 16"], ["Critical Damage Defense", "85 ~ 105"],
+  ["Back Defense", "85 ~ 105"], ["Front Defense", "85 ~ 105"],
+  ["Critical Hit Resist", "15 ~ 24"], ["Block", "8 ~ 16"], ["MP", "32 ~ 44"],
+  ["HP", "64 ~ 81"], ["Natural MP Regen", "7 ~ 15"], ["Natural HP Regen", "15 ~ 24"],
+];
+armorPieces.push({
+  category: "Shoulder", grade: "Rare", equipType: "Shoulder", sockets: "2", selections: "2", enchant: "+5",
+  binding: "Soul Bind", manuallyReviewedAt: "2026-11-30",
+  sourcePage: "https://aion2.gaming.tools/items/210450013", sourceVersion: "2.0.7.0",
+  regionVersion: "AION 2 Global 2.0.7.0 · manually reviewed 2026-11-30",
+  id: "210450013", name: "Vagabond Pauldrons", level: "30", required: "30",
+  defense: "163", hp: "75", pool: "vagabondPauldrons30", sell: "182 Kina (Bound)",
+  upgrade: "Enchantable to +5; at +5: Defense +43, HP +36",
+  skin: "Adamant Guardian (Pauldrons)",
+  obtain: ["Drops from monsters in the Global client"],
+});
+
 const AION2HUB_MANUAL_SYNC = new Set(["210360025","210460025","210440047","210540045","210540124","210540125","210540126","210240127","210540127","210240124","210240125","210240126","210540121","210540122","210540123","210240121","210240122","210240123","210540118","210540119","210540120","210240118","210240119","210240120","210540115","210540116","210540117","210240115","210240116","210240117","210440127","210440124","210440125","210440126","210440121","210440122","210440123","210440118","210440119","210440120","210440115","210440116","210440117","210140124","210140125","210140126","210140127","210140121","210140122","210140123","210140118","210140119","210140120","210140115","210140116","210140117","210140128","210140129","210140138","210140139","210140140","210140136","210140137","210140134","210140135","210140132","210140133","210140130","210140131","210340115","210340116","210340117","210340118","210340119","210340120","210340121","210340122","210340123","210340124","210340125","210340126","210340127","210640096","210640097","210640098","210640099","210640100","210640101","210640102","210640103","210640104","210640111","210640112","210640113","210640114","210640115","210640116","210640117","210640118","210640119","210640120","210640121","210640122","210640123","210640124","210640125","210640126","210640127","210640128","210640129","210640130","210640131","210640132","210640133","210640134","210640135","210640136","210640137","210640138","210640139","210640140","210240138","210240129","210240130","210240131","210240132","210240133","210240134","210240135","210240136","210240137","210240139","210240140","210240128","210440128","210440129","210440130","210440131","210440132","210440133","210440134","210440135","210440136","210440137","210440138","210440139","210440140","210540128","210540129","210540130","210540131","210540132","210540133","210540134","210540135","210540136","210540137","210540138","210540139","210540140","210340128","210340129","210340130","210340131","210340132","210340133","210340134","210340135","210340136","210340137","210340138","210340139","210340140"]);
 const COMMUNITY_MANUAL_SYNC = new Set(["210150013","210760025","210660025","210560025","210230058","210630058","210430058","210440046","210540046","210440027","210540027","210740047","210440053","210540053","210540044","210440044","210540011","210440011","210530011","210530059","210540039","210530085","210530012","210530072","210530062","210530065","210530073","210650097","210550067","210250067","210730058","210330058","210530058","210150067","210440025","210350067","210450067","210350068","210450068","210250068","210550068","210650068","210640137","210640138","210750067","210740029","210540029","210640025","210340025","210240029","210750068",]);
 const communityManualSource = {
@@ -3885,7 +3921,7 @@ export default armorPieces.map((item) => ({
   upgrades: item.upgrade,
   obtain: item.obtain,
   verificationStatus: AION2HUB_MANUAL_SYNC.has(item.id) || COMMUNITY_MANUAL_SYNC.has(item.id) ? "MANUALLY_REVIEWED" : GLOBAL_207_SYNC.has(item.id) ? "GLOBAL_207_CROSSCHECKED" : "",
-  source: COMMUNITY_MANUAL_SYNC.has(item.id) ? {...communityManualSource, clientVersion: item.sourceVersion || communityManualSource.clientVersion, referenceUrl: item.sourcePage} : AION2HUB_MANUAL_SYNC.has(item.id) ? {...aion2HubManualSource, capturedAt: item.manuallyReviewedAt || aion2HubManualSource.capturedAt, ...(item.sourcePage ? {referenceUrl: item.sourcePage} : {})} : GLOBAL_207_SYNC.has(item.id) ? current207Source : {
+  source: COMMUNITY_MANUAL_SYNC.has(item.id) ? {...communityManualSource, ...(item.manuallyReviewedAt ? {capturedAt: item.manuallyReviewedAt} : {}), clientVersion: item.sourceVersion || communityManualSource.clientVersion, referenceUrl: item.sourcePage} : AION2HUB_MANUAL_SYNC.has(item.id) ? {...aion2HubManualSource, capturedAt: item.manuallyReviewedAt || aion2HubManualSource.capturedAt, ...(item.sourcePage ? {referenceUrl: item.sourcePage} : {})} : GLOBAL_207_SYNC.has(item.id) ? current207Source : {
     name: "AION 2 VISION independent item database",
     region: "Global Launch Scale Test snapshot",
     capturedAt: "2026-09-19",
