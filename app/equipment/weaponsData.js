@@ -2427,4 +2427,61 @@ weaponsData.push({
   },
 });
 
+
+weaponsData.push({
+  id: "115050013",
+  name: "Vagabond Guard",
+  region: "GLOBAL",
+  grade: "Rare",
+  group: "Weapon",
+  category: "Guard",
+  itemType: "Guarder",
+  equipType: "SubHand",
+  itemLevel: "30",
+  requiredLevel: "30",
+  icon: "/equipment-icons/115050013.webp",
+  stats: toPairs([
+    ["Attack", "60"],
+    ["Accuracy", "50"],
+    ["Critical Hit", "50"],
+  ]),
+  imprints: toPairs([
+    ["Combat Speed", "3.93% ~ 4.59%"],
+    ["Damage Boost", "2.27% ~ 2.68%"],
+    ["Multi-hit Chance", "3% ~ 3.52%"],
+    ["Weapon Damage Boost", "3% ~ 3.52%"],
+    ["Status Effect Chance", "8% ~ 9.27%"],
+    ["Might", "8 ~ 16"],
+    ["Precision", "8 ~ 16"],
+    ["Attack", "14 ~ 23"],
+    ["Critical Hit", "21 ~ 31"],
+    ["Critical Attack", "30 ~ 42"],
+    ["Back Attack", "30 ~ 42"],
+    ["Front Attack", "30 ~ 42"],
+    ["Accuracy", "29 ~ 40"],
+    ["Block", "17 ~ 27"],
+    ["MP", "64 ~ 81"],
+    ["HP", "129 ~ 155"],
+  ]),
+  obtain: ["Drops from monsters in Chaotic Lower Reshanta"],
+  details: [
+    { label: "Manastone sockets", value: "2" },
+    { label: "Binding", value: "Soul Bind" },
+    { label: "Sell price", value: "436 Kina (Bound)" },
+    { label: "Enchantable to", value: "+5; Attack +17 at +5" },
+    { label: "Region/version", value: "AION 2 Global version 2.0.7.0 · manually reviewed 2026-12-01" },
+  ],
+  verificationStatus: "MANUALLY_REVIEWED",
+  source: {
+    name: "gaming.tools AION 2 Global item page (individually reviewed)",
+    region: "GLOBAL",
+    clientVersion: "2.0.7.0",
+    capturedAt: "2026-12-01",
+    official: false,
+    status: "MANUALLY_REVIEWED",
+    referenceUrl: "https://aion2.gaming.tools/items/115050013",
+    note: "Single item page checked for ID, Rare tier, item/required level, Guard type, all 3 fixed stats, all 16 possible sub-stat ranges, sockets, Soul Bind, sell price and +5 enchant value. Client-listed selection/value weights are omitted because draw and value rules are unverified.",
+  },
+});
+
 export default weaponsData;
